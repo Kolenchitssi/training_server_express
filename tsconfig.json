@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    /* Основные */
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    /* Пути */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Строгая типизация */
+    "strict": true,
+    "skipLibCheck": true,
+
+    /* Импорты */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+
+    /* Удобство */
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+
+    /* Source maps (для отладки) */
+    "sourceMap": true,
+
+    /* Совместимость */
+    "types": ["node"]
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"],
+
+  //alias
+  // import logger from '@/middlewares/logger.ts';
+  "baseUrl": "./src",
+  "paths": {
+    "@/*": ["*"]
+  }
+}
