@@ -22,6 +22,7 @@
     /* Удобство */
     "forceConsistentCasingInFileNames": true,
     "resolveJsonModule": true,
+    "removeComments": true,
 
     /* Source maps (для отладки) */
     "sourceMap": true,
